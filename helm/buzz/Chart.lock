@@ -1,9 +1,9 @@
 dependencies:
 - name: postgres
   repository: file://charts/postgres
-  version: 0.23.0
+  version: 0.24.0
 - name: redis
   repository: file://charts/redis
   version: 0.42.3
-digest: sha256:3929f1b4ba0ce1b7cb0dcf91a8b6c3c9c3b82f0594b94f6e358297641aa48dfd
-generated: "2026-12-11T22:09:45.716733062Z"
+digest: sha256:164d29a99125df9672b489f551780442fd12e1fdcb36fa8b273954c37c3b3889
+generated: "2026-12-12T02:59:19.592186722Z"

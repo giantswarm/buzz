@@ -2,10 +2,11 @@ annotations:
   artifacthub.io/category: database
   artifacthub.io/changes: |-
     - kind: changed
-      description: '[postgres] Add dnsConfig parameter (#1982)'
+      description: '[postgres] Update initContainers.waitForPostgres.repository to v19
+        (#1973)'
       links:
       - name: Pull Request
-        url: https://github.com/CloudPirates-io/helm-charts/pull/1982
+        url: https://github.com/CloudPirates-io/helm-charts/pull/1973
   artifacthub.io/containsSecurityUpdates: "false"
   artifacthub.io/links: |
     - name: PostgreSQL
@@ -23,7 +24,7 @@ annotations:
     url: https://raw.githubusercontent.com/CloudPirates-io/helm-charts/refs/heads/main/cosign.pub
   license: Apache-2.0
 apiVersion: v2
-appVersion: 18.7.0
+appVersion: "19.0"
 dependencies:
 - name: common
   repository: oci://registry-1.docker.io/cloudpirates
@@ -46,4 +47,4 @@ sources:
 - https://github.com/CloudPirates-io/helm-charts/tree/main/charts/postgres
 - https://github.com/postgres/postgres
 type: application
-version: 0.23.0
+version: 0.24.0
