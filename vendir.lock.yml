@@ -18,8 +18,8 @@ directories:
       version: 0.23.0
     path: postgres
   - helmChart:
-      appVersion: 8.10.3
-      version: 0.42.1
+      appVersion: 8.10.5
+      version: 0.42.3
     path: redis
   path: helm/buzz/charts
 kind: LockConfig

@@ -2,7 +2,10 @@ annotations:
   artifacthub.io/category: database
   artifacthub.io/changes: |-
     - kind: changed
-      description: 'Fix #1977'
+      description: '[redis] Update image.repository to v8.10.5 (#1986)'
+      links:
+      - name: Pull Request
+        url: https://github.com/CloudPirates-io/helm-charts/pull/1986
   artifacthub.io/containsSecurityUpdates: "false"
   artifacthub.io/links: |
     - name: Redis
@@ -18,7 +21,7 @@ annotations:
     url: https://raw.githubusercontent.com/CloudPirates-io/helm-charts/refs/heads/main/cosign.pub
   license: Apache-2.0
 apiVersion: v2
-appVersion: 8.10.3
+appVersion: 8.10.5
 dependencies:
 - name: common
   repository: oci://registry-1.docker.io/cloudpirates
@@ -43,4 +46,4 @@ sources:
 - https://github.com/CloudPirates-io/helm-charts/tree/main/charts/redis
 - https://github.com/redis/redis
 type: application
-version: 0.42.1
+version: 0.42.3
