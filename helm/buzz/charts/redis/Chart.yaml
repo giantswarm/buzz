@@ -2,10 +2,11 @@ annotations:
   artifacthub.io/category: database
   artifacthub.io/changes: |-
     - kind: changed
-      description: '[redis] Update image.repository to v8.10.5 (#1986)'
+      description: '[alpine/kubectl] Update sentinel.masterService.image.repository to
+        v1.37.4 (#1962)'
       links:
       - name: Pull Request
-        url: https://github.com/CloudPirates-io/helm-charts/pull/1986
+        url: https://github.com/CloudPirates-io/helm-charts/pull/1962
   artifacthub.io/containsSecurityUpdates: "false"
   artifacthub.io/links: |
     - name: Redis
@@ -21,7 +22,7 @@ annotations:
     url: https://raw.githubusercontent.com/CloudPirates-io/helm-charts/refs/heads/main/cosign.pub
   license: Apache-2.0
 apiVersion: v2
-appVersion: 8.10.5
+appVersion: 8.12.2
 dependencies:
 - name: common
   repository: oci://registry-1.docker.io/cloudpirates
@@ -46,4 +47,4 @@ sources:
 - https://github.com/CloudPirates-io/helm-charts/tree/main/charts/redis
 - https://github.com/redis/redis
 type: application
-version: 0.42.3
+version: 0.42.6
