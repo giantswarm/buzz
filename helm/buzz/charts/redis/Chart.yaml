@@ -2,11 +2,7 @@ annotations:
   artifacthub.io/category: database
   artifacthub.io/changes: |-
     - kind: changed
-      description: '[redis] Apply commonAnnotations to the Sentinel master discovery Deployment
-        (#1998)'
-      links:
-      - name: Pull Request
-        url: https://github.com/CloudPirates-io/helm-charts/pull/1998
+      description: '[redis] Add PodMonitor support for the metrics exporter'
   artifacthub.io/containsSecurityUpdates: "false"
   artifacthub.io/links: |
     - name: Redis
@@ -47,4 +43,4 @@ sources:
 - https://github.com/CloudPirates-io/helm-charts/tree/main/charts/redis
 - https://github.com/redis/redis
 type: application
-version: 0.42.8
+version: 0.42.10

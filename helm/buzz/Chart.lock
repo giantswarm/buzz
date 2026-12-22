@@ -4,6 +4,6 @@ dependencies:
   version: 0.24.1
 - name: redis
   repository: file://charts/redis
-  version: 0.42.8
-digest: sha256:7ddf55d87289601fceca0fac21904405a2bbbffc98698725046eacc9082bc640
-generated: "2026-12-19T02:34:40.743633195Z"
+  version: 0.42.10
+digest: sha256:137e9d8f1e11cda0d3d9dfbaa4212a96fc10254cf66602368b052789ab9846b2
+generated: "2026-12-21T22:41:01.818620654Z"
