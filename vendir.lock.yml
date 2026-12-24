@@ -15,7 +15,7 @@ directories:
 - contents:
   - helmChart:
       appVersion: "19.0"
-      version: 0.24.1
+      version: 0.24.2
     path: postgres
   - helmChart:
       appVersion: 8.12.2
