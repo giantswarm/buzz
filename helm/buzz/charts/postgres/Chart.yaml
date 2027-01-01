@@ -2,10 +2,10 @@ annotations:
   artifacthub.io/category: database
   artifacthub.io/changes: |-
     - kind: changed
-      description: '[postgres] Improve startupProbe config (#2018)'
+      description: '[postgres] Update image.repository to a3b4811 (#2001)'
       links:
       - name: Pull Request
-        url: https://github.com/CloudPirates-io/helm-charts/pull/2018
+        url: https://github.com/CloudPirates-io/helm-charts/pull/2001
   artifacthub.io/containsSecurityUpdates: "false"
   artifacthub.io/links: |
     - name: PostgreSQL
@@ -46,4 +46,4 @@ sources:
 - https://github.com/CloudPirates-io/helm-charts/tree/main/charts/postgres
 - https://github.com/postgres/postgres
 type: application
-version: 0.24.2
+version: 0.24.3
